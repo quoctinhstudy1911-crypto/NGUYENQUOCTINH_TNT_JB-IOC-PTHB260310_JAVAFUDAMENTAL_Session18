@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/1e4a7a3e-325a-49bc-9eae-bb401ae82de6/console.sql" value="1e4a7a3e-325a-49bc-9eae-bb401ae82de6" />
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/1e4a7a3e-325a-49bc-9eae-bb401ae82de6/console_1.sql" value="1e4a7a3e-325a-49bc-9eae-bb401ae82de6" />
+    <file url="file://$PROJECT_DIR$/src/main/java/com/stu/productmanager/dao/ProductDao.java" value="1e4a7a3e-325a-49bc-9eae-bb401ae82de6" />
+    <file url="file://$PROJECT_DIR$/src/main/java/com/stu/productmanager/database/db.sql" value="1e4a7a3e-325a-49bc-9eae-bb401ae82de6" />
+  </component>
+</project>
